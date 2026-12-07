@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="Primary Languages">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#14213d"/></linearGradient></defs>
+<rect width="1000" height="330" rx="24" fill="url(#bg)" stroke="#334155"/>
+<text x="32" y="48" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">Primary Languages</text>
+<text x="32" y="76" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">Distribution by public repository count</text>
+<text x="32" y="128" fill="#e2e8f0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">TypeScript</text>
+<rect x="190" y="112" width="650" height="18" rx="9" fill="#1e293b"/>
+<rect x="190" y="112" width="130.0" height="18" rx="9" fill="#3178C6"/>
+<text x="958" y="128" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end">2 · 20%</text>
+<text x="32" y="162" fill="#e2e8f0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">HTML</text>
+<rect x="190" y="146" width="650" height="18" rx="9" fill="#1e293b"/>
+<rect x="190" y="146" width="130.0" height="18" rx="9" fill="#E34F26"/>
+<text x="958" y="162" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end">2 · 20%</text>
+<text x="32" y="196" fill="#e2e8f0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">Go</text>
+<rect x="190" y="180" width="650" height="18" rx="9" fill="#1e293b"/>
+<rect x="190" y="180" width="130.0" height="18" rx="9" fill="#00ADD8"/>
+<text x="958" y="196" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end">2 · 20%</text>
+<text x="32" y="230" fill="#e2e8f0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">JavaScript</text>
+<rect x="190" y="214" width="650" height="18" rx="9" fill="#1e293b"/>
+<rect x="190" y="214" width="130.0" height="18" rx="9" fill="#F7DF1E"/>
+<text x="958" y="230" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end">2 · 20%</text>
+<text x="32" y="264" fill="#e2e8f0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">Python</text>
+<rect x="190" y="248" width="650" height="18" rx="9" fill="#1e293b"/>
+<rect x="190" y="248" width="65.0" height="18" rx="9" fill="#3776AB"/>
+<text x="958" y="264" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end">1 · 10%</text>
+<text x="32" y="298" fill="#e2e8f0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">Vue</text>
+<rect x="190" y="282" width="650" height="18" rx="9" fill="#1e293b"/>
+<rect x="190" y="282" width="65.0" height="18" rx="9" fill="#41B883"/>
+<text x="958" y="298" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end">1 · 10%</text>
+</svg>

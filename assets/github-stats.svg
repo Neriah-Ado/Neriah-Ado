@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-label="GitHub Snapshot">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#14213d"/></linearGradient></defs>
+<rect width="1000" height="210" rx="24" fill="url(#bg)" stroke="#334155"/>
+<text x="32" y="48" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">GitHub Snapshot</text>
+<text x="32" y="76" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">Public repositories only · private work is excluded</text>
+<rect x="32" y="104" width="216" height="76" rx="14" fill="#0f172a" stroke="#1e293b"/>
+<text x="50" y="132" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start">PUBLIC REPOSITORIES</text>
+<text x="50" y="165" fill="#67e8f9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="750" text-anchor="start">14</text>
+<rect x="272" y="104" width="216" height="76" rx="14" fill="#0f172a" stroke="#1e293b"/>
+<text x="290" y="132" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start">PUBLIC STARS</text>
+<text x="290" y="165" fill="#fbbf24" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="750" text-anchor="start">7</text>
+<rect x="512" y="104" width="216" height="76" rx="14" fill="#0f172a" stroke="#1e293b"/>
+<text x="530" y="132" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start">FOLLOWERS</text>
+<text x="530" y="165" fill="#c084fc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="750" text-anchor="start">0</text>
+<rect x="752" y="104" width="216" height="76" rx="14" fill="#0f172a" stroke="#1e293b"/>
+<text x="770" y="132" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start">FOLLOWING</text>
+<text x="770" y="165" fill="#34d399" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="750" text-anchor="start">0</text>
+</svg>

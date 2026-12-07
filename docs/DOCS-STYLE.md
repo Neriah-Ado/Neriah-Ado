@@ -34,7 +34,7 @@
 | 11 | 已知限制 | 是 | 每条说明影响与绕行方案（吸收 StepFun-Code-GUI 写法） |
 | 12 | 故障排查 / FAQ | 是 | 表格或 Q/A，≥5 条 |
 | 13 | 许可证（+ 上游署名） | 是 | 中文文档 `## 许可证`、英文 `## License`；版权行 `© YYYY Neriah` |
-| 14 | 文档地图 | 多子文档仓库必备 | 列出各文档职责与入口（private-knowledge-base 需要） |
+| 14 | 文档地图 | 多子文档仓库必备 | 列出各文档职责与入口（私有知识库项目需要） |
 
 - 内部开发内容（工作原理细节、本地预览、测试脚本）保留但下沉 `docs/development.md`，README 只放链接。
 - 小仓库（`Neriah-Ado` 主页、`Web`）用精简版：H1 → 简介 → 使用/示例 → 许可证；不强行补徽章与 FAQ。
@@ -92,7 +92,7 @@
 | StepFun-Code-GUI | 补「功能特性」；补 CHANGELOG；发布说明加日期与索引；README 链到 `docs/releases/` |
 | stepcode-plugins | 13 个插件 README 套统一 6 节模板；删内部代号；根 README 补 tagline 与语言策略；CHANGELOG 去掉 `Other Changes` |
 | dsh-resident-theme | H1 对齐包名/产品名；README 与 AGENTS 去重；「开发」下沉；description 同源 |
-| private-knowledge-base | 三套部署文档收敛为「根 README 概览 + DEPLOY 全流程 + kb-server 第 5 章细节」并互链；补 CHANGELOG；代码块标语言；修 `#` 注释行 |
+| 私有知识库项目 | 三套部署文档收敛为「根 README 概览 + DEPLOY 全流程 + kb-server 第 5 章细节」并互链；补 CHANGELOG；代码块标语言；修 `#` 注释行 |
 | step-code-context-compaction | 补 `README.en.md` 并与中文逐节对应；与通用版 SKILL/参考表去重；加语言切换行 |
 | context-compaction-skill | `## License`→`## 许可证`；版本节去硬编码；补示例 |
 | Neriah-Ado | 修 H1；`./PICTURE`、`./YesPlayMusic`、`./Web` 改绝对 URL；补简介与仓库索引表 |
