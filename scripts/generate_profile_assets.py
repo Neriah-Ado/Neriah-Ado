@@ -80,8 +80,8 @@ def write_languages(repos):
 
 def main():
     ASSETS.mkdir(parents=True, exist_ok=True)
-    user = api("user")
-    repos = [repo for repo in api("user/repos?affiliation=owner&per_page=100") if repo.get("visibility") == "public"]
+    user = api("users/Neriah-Ado")
+    repos = [repo for repo in api("users/Neriah-Ado/repos?per_page=100&type=owner") if repo.get("visibility") == "public"]
     write_stats(user, repos)
     write_languages(repos)
     print(f"Generated assets from {len(repos)} public repositories.")

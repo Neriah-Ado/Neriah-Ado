@@ -16,6 +16,11 @@
 - 新增自动生成贪吃蛇贡献图的 GitHub Actions 工作流。
 - 新增 `scripts/generate_profile_assets.py` 与定时工作流，仅根据公开仓库生成本地 GitHub 统计和主要语言 SVG，避免第三方统计服务失效导致破图。
 
+### 修复
+
+- 统计资产工作流改用公开用户接口，兼容 GitHub Actions 集成令牌权限。
+- 贪吃蛇贡献图改用 jsDelivr，避免 raw.githubusercontent.com 对浅色 SVG 返回 404。
+
 ## [1.1.0] - 2026-10-22
 
 ### 新增
