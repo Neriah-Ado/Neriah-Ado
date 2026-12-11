@@ -5,7 +5,7 @@
 <text x="32" y="76" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">Public repositories only · private work is excluded</text>
 <rect x="32" y="104" width="216" height="76" rx="14" fill="#0f172a" stroke="#1e293b"/>
 <text x="50" y="132" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start">PUBLIC REPOSITORIES</text>
-<text x="50" y="165" fill="#67e8f9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="750" text-anchor="start">14</text>
+<text x="50" y="165" fill="#67e8f9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="750" text-anchor="start">15</text>
 <rect x="272" y="104" width="216" height="76" rx="14" fill="#0f172a" stroke="#1e293b"/>
 <text x="290" y="132" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start">PUBLIC STARS</text>
 <text x="290" y="165" fill="#fbbf24" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="750" text-anchor="start">9</text>
